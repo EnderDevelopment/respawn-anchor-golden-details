@@ -1,0 +1,35 @@
+{
+  "format_version": 1.21.0,
+  "minecraft:entity": {
+    "description": {
+      "identifier": "endersteel:thrown_green_steel_anchor",
+      "is_spawnable": false,
+      "is_summonable": true
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["projectile", "green_steel"]
+      },
+      "minecraft:health": { "value": 5, "max": 5 },
+      "minecraft:collision_box": { "width": 0.4, "height": 0.4 },
+      "minecraft:physics": {},
+      "minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": false },
+      "minecraft:projectile": {
+        "power": 1.5,
+        "gravity": 0.05,
+        "uncertainty_base": 1.0,
+        "uncertainty_multiplier": 1.0,
+        "on_hit": {
+          "impact_damage": { "damage": 3, "knockback": true },
+          "damage_attack": { "damage": 3 },
+          "stick_in_ground": { "should_stick_in_ground": 1 },
+          "remove_on_hit": {},
+          "particle_on_hit": {
+            "particle_type": "largeexplode",
+            "on_any_hit": true
+          }
+        }
+      }
+    }
+  }
+}

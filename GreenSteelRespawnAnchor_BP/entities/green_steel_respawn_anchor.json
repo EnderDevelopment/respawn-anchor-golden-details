@@ -1,0 +1,25 @@
+{
+  "format_version": 1.21.0,
+  "minecraft:entity": {
+    "description": {
+      "identifier": "endersteel:green_steel_respawn_anchor",
+      "is_spawnable": true,
+      "is_summonable": true
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["anchor", "green_steel", "inanimate"]
+      },
+      "minecraft:nameable": {},
+      "minecraft:health": { "value": 40, "max": 40 },
+      "minecraft:collision_box": { "width": 0.9, "height": 1.0 },
+      "minecraft:knockback_resistance": { "value": 1.0 },
+      "minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": true },
+      "minecraft:physics": {},
+      "minecraft:movement.basic": {},
+      "minecraft:navigation.walk": { "avoid_damage_blocks": true },
+      "minecraft:jump.static": {},
+      "minecraft:behavior.float": { "priority": 0 }
+    }
+  }
+}

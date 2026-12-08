@@ -1,0 +1,23 @@
+{
+  "format_version": 1.21.0,
+  "minecraft:item": {
+    "description": {
+      "identifier": "endersteel:green_steel_respawn_anchor",
+      "menu_category": { "category": "items" }
+    },
+    "components": {
+      "minecraft:icon": { "texture": "green_steel_respawn_anchor" },
+      "minecraft:display_name": { "value": "Green Steel Respawn Anchor" },
+      "minecraft:max_stack_size": 16,
+      "minecraft:throwable": {
+        "do_swing_animation": true,
+        "launch_power_scale": 1.0,
+        "max_launch_power": 1.0
+      },
+      "minecraft:projectile": {
+        "projectile_entity": "endersteel:thrown_green_steel_anchor",
+        "minimum_critical_power": 1.25
+      }
+    }
+  }
+}

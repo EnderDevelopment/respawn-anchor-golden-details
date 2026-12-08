@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "GreenSteelRespawnAnchor_RP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "green_steel_respawn_anchor": {
+      "textures": "textures/items/green_steel_respawn_anchor"
+    }
+  }
+}
